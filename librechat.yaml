@@ -138,7 +138,12 @@ actions:
     - "google.com"
 
 # Example MCP Servers Object Structure
-# mcpServers:
+mcpServers:
+  # 这里配置 mcp server 地址
+  nodeseek:
+    type: streamable-http
+    url: http://mjj.789798.xyz/mcp/nodeseek
+    timeout: 60000
 #   everything:
 #     # type: sse # type can optionally be omitted
 #     url: http://localhost:3001/sse
